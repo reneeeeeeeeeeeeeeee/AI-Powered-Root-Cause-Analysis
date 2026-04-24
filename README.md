@@ -133,4 +133,6 @@ The PoC combined:
 - `scikit-learn` components such as label encoding
 - domain-specific categorical context such as business type, specialization, and product category
 
+In the original Streamlit prediction page, the dropdowns provided business-context framing for the user interface. The actual model inference was driven by the free-text contact driver input submitted by the user, not by hard-coded mappings from the dropdown selections.
+
 The notebook captures the exploratory workflow behind this approach, including parts of the data preparation and model reasoning that informed the application.
