@@ -28,6 +28,7 @@ The repository contains:
 - a small Streamlit app with a project summary page and a root cause prediction interface
 - a Jupyter notebook documenting parts of the exploratory data work, model experimentation, training flow, and validation logic
 - supporting documentation assets in [`assets/documentation/`](assets/documentation/)
+- an optional experimental app variant in [`optional/`](optional/) that explores root cause prediction from flowchart or production-process images
 
 Main entry points:
 
@@ -35,6 +36,13 @@ Main entry points:
 - [`app_pages/root_cause_app.py`](app_pages/root_cause_app.py)
 - [`app_pages/summary_app.py`](app_pages/summary_app.py)
 - [`jupyter_notebooks/RootCausePrediction.ipynb`](jupyter_notebooks/RootCausePrediction.ipynb)
+
+Optional experimental entry points:
+
+- [`optional/main_app.py`](optional/main_app.py)
+- [`optional/flow_chart_app.py`](optional/flow_chart_app.py)
+
+The optional flowchart version was an early experimental extension of the original idea: instead of only entering a customer contact driver as text, the app explored whether a flowchart or production-process image could be used as an input signal for root cause prediction. In its current form, this works through text extraction from the uploaded image with OCR and then applies the text-based prediction flow. Conceptually, the same direction could be expanded further with deeper image recognition, where visual structure, process steps, symbols, and production context are interpreted directly rather than relying primarily on extracted text.
 
 ## Additional Documentation
 
